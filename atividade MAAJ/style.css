@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+body {
+  background-color: #F4DAD4; 
+  color: #5B2C2C;
+}
+
+
+header {
+  background-color: #B5673F; 
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+
+main {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+
+section {
+  background-color: #FFF;
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  margin-top: 50px;
+}
+
+
+h2 {
+  margin-bottom: 15px;
+  color: #B5673F;
+}
+
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #E0B890; 
+  outline: none;
+}
+
+
+
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background-color: #B5673F;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+button:hover {
+  background-color: #9E5634;
+}
+
+ul {
+  list-style: none;
+}
+
+
+li {
+  background-color: #D2E0D0; 
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+
+#totalPedidos {
+  margin-top: 15px;
+  color: #B5673F;
+}
